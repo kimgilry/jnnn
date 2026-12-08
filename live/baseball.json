@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T19:30:42.646491+09:00",
-  "dateKST": "2026-12-08",
+  "generatedAt": "2026-12-09T07:03:49.084274+09:00",
+  "dateKST": "2026-12-09",
   "mode": "PRE_GAME_ONLY",
   "oddsUsedForAnalysis": false,
   "sources": {
@@ -22,25 +22,25 @@
     },
     "MLBFirstInning": {
       "ok": true,
-      "games": 693
+      "games": 683
     }
   },
   "games": [],
   "firstInningMLB": {
-    "rawGames": 693,
-    "evaluatedPicks": 209,
+    "rawGames": 683,
+    "evaluatedPicks": 203,
     "correct": 114,
-    "accuracy": 54.55,
-    "coverage": 30.16,
+    "accuracy": 56.16,
+    "coverage": 29.72,
     "YRFI": {
-      "picks": 120,
-      "correct": 67,
-      "accuracy": 55.83
+      "picks": 116,
+      "correct": 66,
+      "accuracy": 56.9
     },
     "NRFI": {
-      "picks": 89,
-      "correct": 47,
-      "accuracy": 52.81
+      "picks": 87,
+      "correct": 48,
+      "accuracy": 55.17
     },
     "window": 20,
     "minGames": 10,
@@ -50,6 +50,46 @@
     },
     "note": "각 경기 예측 시 해당 경기 이전 기록만 사용. 미래누설 없음.",
     "teamRatesLast30": {
+      "Cleveland Guardians": {
+        "games": 30,
+        "scored1stPct": 30.0,
+        "allowed1stPct": 30.0
+      },
+      "Detroit Tigers": {
+        "games": 30,
+        "scored1stPct": 33.3,
+        "allowed1stPct": 40.0
+      },
+      "Pittsburgh Pirates": {
+        "games": 30,
+        "scored1stPct": 26.7,
+        "allowed1stPct": 16.7
+      },
+      "Miami Marlins": {
+        "games": 30,
+        "scored1stPct": 10.0,
+        "allowed1stPct": 20.0
+      },
+      "Chicago Cubs": {
+        "games": 30,
+        "scored1stPct": 36.7,
+        "allowed1stPct": 26.7
+      },
+      "Washington Nationals": {
+        "games": 30,
+        "scored1stPct": 23.3,
+        "allowed1stPct": 30.0
+      },
+      "Seattle Mariners": {
+        "games": 30,
+        "scored1stPct": 30.0,
+        "allowed1stPct": 46.7
+      },
+      "New York Yankees": {
+        "games": 30,
+        "scored1stPct": 26.7,
+        "allowed1stPct": 16.7
+      },
       "Boston Red Sox": {
         "games": 30,
         "scored1stPct": 26.7,
@@ -79,6 +119,16 @@
         "games": 30,
         "scored1stPct": 40.0,
         "allowed1stPct": 40.0
+      },
+      "Cincinnati Reds": {
+        "games": 30,
+        "scored1stPct": 26.7,
+        "allowed1stPct": 46.7
+      },
+      "Chicago White Sox": {
+        "games": 30,
+        "scored1stPct": 40.0,
+        "allowed1stPct": 30.0
       },
       "Philadelphia Phillies": {
         "games": 30,
@@ -149,56 +199,6 @@
         "games": 30,
         "scored1stPct": 23.3,
         "allowed1stPct": 20.0
-      },
-      "Cleveland Guardians": {
-        "games": 30,
-        "scored1stPct": 30.0,
-        "allowed1stPct": 30.0
-      },
-      "Detroit Tigers": {
-        "games": 30,
-        "scored1stPct": 33.3,
-        "allowed1stPct": 40.0
-      },
-      "Pittsburgh Pirates": {
-        "games": 30,
-        "scored1stPct": 26.7,
-        "allowed1stPct": 16.7
-      },
-      "Miami Marlins": {
-        "games": 30,
-        "scored1stPct": 10.0,
-        "allowed1stPct": 20.0
-      },
-      "Chicago Cubs": {
-        "games": 30,
-        "scored1stPct": 36.7,
-        "allowed1stPct": 26.7
-      },
-      "Washington Nationals": {
-        "games": 30,
-        "scored1stPct": 23.3,
-        "allowed1stPct": 30.0
-      },
-      "Seattle Mariners": {
-        "games": 30,
-        "scored1stPct": 30.0,
-        "allowed1stPct": 46.7
-      },
-      "New York Yankees": {
-        "games": 30,
-        "scored1stPct": 26.7,
-        "allowed1stPct": 16.7
-      },
-      "Cincinnati Reds": {
-        "games": 30,
-        "scored1stPct": 26.7,
-        "allowed1stPct": 46.7
-      },
-      "Chicago White Sox": {
-        "games": 30,
-        "scored1stPct": 40.0,
-        "allowed1stPct": 30.0
       }
     }
   }
