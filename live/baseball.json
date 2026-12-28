@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T19:21:35.443729+09:00",
-  "dateKST": "2026-12-28",
+  "generatedAt": "2026-12-29T06:08:57.308986+09:00",
+  "dateKST": "2026-12-29",
   "mode": "PRE_GAME_ONLY",
   "oddsUsedForAnalysis": false,
   "sources": {
@@ -22,25 +22,25 @@
     },
     "MLBFirstInning": {
       "ok": true,
-      "games": 426
+      "games": 412
     }
   },
   "games": [],
   "firstInningMLB": {
-    "rawGames": 426,
-    "evaluatedPicks": 101,
-    "correct": 55,
-    "accuracy": 54.46,
-    "coverage": 23.71,
+    "rawGames": 412,
+    "evaluatedPicks": 84,
+    "correct": 41,
+    "accuracy": 48.81,
+    "coverage": 20.39,
     "YRFI": {
-      "picks": 74,
-      "correct": 43,
-      "accuracy": 58.11
+      "picks": 61,
+      "correct": 31,
+      "accuracy": 50.82
     },
     "NRFI": {
-      "picks": 27,
-      "correct": 12,
-      "accuracy": 44.44
+      "picks": 23,
+      "correct": 10,
+      "accuracy": 43.48
     },
     "window": 20,
     "minGames": 10,
@@ -50,155 +50,155 @@
     },
     "note": "각 경기 예측 시 해당 경기 이전 기록만 사용. 미래누설 없음.",
     "teamRatesLast30": {
-      "Miami Marlins": {
-        "games": 26,
-        "scored1stPct": 7.7,
-        "allowed1stPct": 23.1
-      },
-      "Washington Nationals": {
-        "games": 24,
-        "scored1stPct": 25.0,
-        "allowed1stPct": 37.5
-      },
-      "Colorado Rockies": {
-        "games": 26,
-        "scored1stPct": 30.8,
-        "allowed1stPct": 46.2
+      "San Francisco Giants": {
+        "games": 25,
+        "scored1stPct": 44.0,
+        "allowed1stPct": 32.0
       },
       "Atlanta Braves": {
         "games": 30,
         "scored1stPct": 30.0,
         "allowed1stPct": 33.3
       },
-      "Boston Red Sox": {
-        "games": 28,
-        "scored1stPct": 25.0,
-        "allowed1stPct": 39.3
-      },
-      "New York Yankees": {
-        "games": 30,
-        "scored1stPct": 26.7,
-        "allowed1stPct": 16.7
-      },
-      "Seattle Mariners": {
-        "games": 26,
-        "scored1stPct": 30.8,
-        "allowed1stPct": 46.2
-      },
-      "Toronto Blue Jays": {
-        "games": 25,
-        "scored1stPct": 36.0,
-        "allowed1stPct": 36.0
-      },
-      "Kansas City Royals": {
-        "games": 25,
-        "scored1stPct": 52.0,
-        "allowed1stPct": 40.0
-      },
-      "Cleveland Guardians": {
-        "games": 30,
-        "scored1stPct": 30.0,
-        "allowed1stPct": 30.0
-      },
-      "Los Angeles Dodgers": {
-        "games": 30,
-        "scored1stPct": 23.3,
-        "allowed1stPct": 20.0
-      },
-      "Detroit Tigers": {
-        "games": 27,
-        "scored1stPct": 37.0,
-        "allowed1stPct": 44.4
-      },
       "San Diego Padres": {
         "games": 30,
         "scored1stPct": 36.7,
         "allowed1stPct": 23.3
+      },
+      "Cincinnati Reds": {
+        "games": 25,
+        "scored1stPct": 32.0,
+        "allowed1stPct": 40.0
+      },
+      "New York Mets": {
+        "games": 25,
+        "scored1stPct": 44.0,
+        "allowed1stPct": 36.0
       },
       "Tampa Bay Rays": {
         "games": 30,
         "scored1stPct": 33.3,
         "allowed1stPct": 23.3
       },
-      "Chicago White Sox": {
-        "games": 30,
-        "scored1stPct": 40.0,
-        "allowed1stPct": 30.0
+      "Seattle Mariners": {
+        "games": 25,
+        "scored1stPct": 32.0,
+        "allowed1stPct": 44.0
+      },
+      "Boston Red Sox": {
+        "games": 27,
+        "scored1stPct": 25.9,
+        "allowed1stPct": 40.7
+      },
+      "Miami Marlins": {
+        "games": 25,
+        "scored1stPct": 8.0,
+        "allowed1stPct": 24.0
+      },
+      "Washington Nationals": {
+        "games": 23,
+        "scored1stPct": 26.1,
+        "allowed1stPct": 39.1
+      },
+      "Detroit Tigers": {
+        "games": 26,
+        "scored1stPct": 38.5,
+        "allowed1stPct": 46.2
       },
       "Minnesota Twins": {
-        "games": 26,
-        "scored1stPct": 34.6,
-        "allowed1stPct": 38.5
-      },
-      "Texas Rangers": {
-        "games": 26,
-        "scored1stPct": 34.6,
-        "allowed1stPct": 26.9
+        "games": 25,
+        "scored1stPct": 32.0,
+        "allowed1stPct": 40.0
       },
       "Milwaukee Brewers": {
         "games": 30,
         "scored1stPct": 36.7,
         "allowed1stPct": 13.3
       },
-      "Pittsburgh Pirates": {
-        "games": 25,
-        "scored1stPct": 28.0,
-        "allowed1stPct": 20.0
-      },
-      "St. Louis Cardinals": {
-        "games": 25,
-        "scored1stPct": 20.0,
-        "allowed1stPct": 52.0
-      },
-      "Houston Astros": {
-        "games": 28,
-        "scored1stPct": 35.7,
-        "allowed1stPct": 17.9
-      },
-      "New York Mets": {
-        "games": 26,
-        "scored1stPct": 46.2,
-        "allowed1stPct": 38.5
-      },
-      "Baltimore Orioles": {
-        "games": 25,
-        "scored1stPct": 28.0,
-        "allowed1stPct": 32.0
+      "Chicago Cubs": {
+        "games": 27,
+        "scored1stPct": 29.6,
+        "allowed1stPct": 29.6
       },
       "Athletics": {
-        "games": 26,
-        "scored1stPct": 30.8,
-        "allowed1stPct": 38.5
+        "games": 25,
+        "scored1stPct": 28.0,
+        "allowed1stPct": 36.0
       },
-      "Philadelphia Phillies": {
+      "Texas Rangers": {
+        "games": 25,
+        "scored1stPct": 36.0,
+        "allowed1stPct": 24.0
+      },
+      "Chicago White Sox": {
+        "games": 30,
+        "scored1stPct": 40.0,
+        "allowed1stPct": 30.0
+      },
+      "Houston Astros": {
+        "games": 27,
+        "scored1stPct": 33.3,
+        "allowed1stPct": 14.8
+      },
+      "Baltimore Orioles": {
+        "games": 24,
+        "scored1stPct": 25.0,
+        "allowed1stPct": 29.2
+      },
+      "Colorado Rockies": {
+        "games": 25,
+        "scored1stPct": 32.0,
+        "allowed1stPct": 48.0
+      },
+      "New York Yankees": {
         "games": 29,
-        "scored1stPct": 34.5,
-        "allowed1stPct": 34.5
+        "scored1stPct": 27.6,
+        "allowed1stPct": 17.2
       },
       "Los Angeles Angels": {
-        "games": 26,
-        "scored1stPct": 26.9,
-        "allowed1stPct": 19.2
-      },
-      "Cincinnati Reds": {
-        "games": 26,
-        "scored1stPct": 30.8,
-        "allowed1stPct": 42.3
-      },
-      "Chicago Cubs": {
-        "games": 28,
-        "scored1stPct": 32.1,
-        "allowed1stPct": 28.6
-      },
-      "San Francisco Giants": {
         "games": 25,
-        "scored1stPct": 44.0,
-        "allowed1stPct": 32.0
+        "scored1stPct": 24.0,
+        "allowed1stPct": 20.0
+      },
+      "Philadelphia Phillies": {
+        "games": 28,
+        "scored1stPct": 35.7,
+        "allowed1stPct": 32.1
       },
       "Arizona Diamondbacks": {
         "games": 24,
         "scored1stPct": 25.0,
         "allowed1stPct": 20.8
+      },
+      "Pittsburgh Pirates": {
+        "games": 24,
+        "scored1stPct": 29.2,
+        "allowed1stPct": 20.8
+      },
+      "Toronto Blue Jays": {
+        "games": 24,
+        "scored1stPct": 33.3,
+        "allowed1stPct": 37.5
+      },
+      "Cleveland Guardians": {
+        "games": 30,
+        "scored1stPct": 30.0,
+        "allowed1stPct": 30.0
+      },
+      "Kansas City Royals": {
+        "games": 24,
+        "scored1stPct": 50.0,
+        "allowed1stPct": 37.5
+      },
+      "St. Louis Cardinals": {
+        "games": 24,
+        "scored1stPct": 20.8,
+        "allowed1stPct": 54.2
+      },
+      "Los Angeles Dodgers": {
+        "games": 30,
+        "scored1stPct": 23.3,
+        "allowed1stPct": 20.0
       }
     }
   }
